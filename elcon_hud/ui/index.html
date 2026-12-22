@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- A HUD: loaded with the resource and kept, so it is there from the first frame. -->
+<meta name="sixm-nui-persistent" content="true">
+<title>elcon_hud</title>
+<link rel="stylesheet" href="css/hud.css">
+<link rel="stylesheet" href="css/menu.css">
+<script src="js/icons.js" defer></script>
+<script src="js/core.js" defer></script>
+<script src="js/hud.js" defer></script>
+<script src="js/menu.js" defer></script>
+<script src="js/editor.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<!-- Everything from the server goes in as text, never as markup. -->
+<div id="cinema" aria-hidden="true"><i class="bar top"></i><i class="bar bottom"></i></div>
+<div id="hud" hidden></div>
+<div id="guides" aria-hidden="true"></div>
+<div id="editbar" hidden></div>
+<div id="menu" hidden></div>
+<div id="pop" hidden></div>
+</body>
+</html>

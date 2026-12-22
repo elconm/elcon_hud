@@ -1,0 +1,35 @@
+description = "elcon_hud: a HUD every player sets up with /hud. Job, rank and gang, health and armour (the game's own or custom), needs, money, street and postal, speedometer, ammo. XEL or no framework"
+version = "1.0.0"
+autostart = true
+server_scripts = ["xel.luau", "config.luau", "server.luau"]
+client_scripts = ["xel.luau", "config.luau", "client.luau"]
+ui_page = "ui/index.html"
+files = [
+    "ui/index.html",
+    "ui/css/hud.css",
+    "ui/css/menu.css",
+    "ui/js/icons.js",
+    "ui/js/core.js",
+    "ui/js/hud.js",
+    "ui/js/menu.js",
+    "ui/js/editor.js",
+    "ui/js/main.js",
+    "ui/fonts/bebas-neue-400.woff2",
+    "ui/fonts/oswald-500.woff2",
+    "ui/fonts/oswald-600.woff2",
+    "ui/fonts/barlow-condensed-600.woff2",
+    "ui/fonts/barlow-condensed-700.woff2",
+    "ui/fonts/rajdhani-600.woff2",
+    "ui/fonts/rajdhani-700.woff2",
+    "ui/fonts/teko-500.woff2",
+    "ui/fonts/teko-600.woff2",
+    "ui/fonts/chakra-petch-600.woff2",
+    "ui/fonts/figtree.woff2",
+    "ui/fonts/bebas-neue-OFL.txt",
+    "ui/fonts/oswald-OFL.txt",
+    "ui/fonts/barlow-condensed-OFL.txt",
+    "ui/fonts/rajdhani-OFL.txt",
+    "ui/fonts/teko-OFL.txt",
+    "ui/fonts/chakra-petch-OFL.txt",
+    "ui/fonts/figtree-OFL.txt",
+]
