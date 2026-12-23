@@ -1,0 +1,31 @@
+# Builds elcon_hud-<tag>.zip (both resource folders, the README and the licence, ready
+# for resources/) and attaches it to the release. Runs by itself when a release is
+# published, or by hand from the Actions tab for a release that already exists.
+name: Release zip
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag of the release to attach the zip to (for example v1.0.0)
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Get the release's files
+        run: git clone --quiet --depth 1 --branch "$TAG" "https://github.com/$GITHUB_REPOSITORY.git" src
+      - name: Make the zip
+        working-directory: src
+        run: zip -r -9 "../elcon_hud-$TAG.zip" elcon_hud elcon_hud_game README.md LICENSE
+      - name: Attach it to the release
+        run: gh release upload "$TAG" "elcon_hud-$TAG.zip" --clobber --repo "$GITHUB_REPOSITORY"

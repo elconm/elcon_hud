@@ -41,8 +41,9 @@ through a two-line bridge.
 
 ## Install
 
-1. Download the zip from the [latest release](https://github.com/elconm/elcon_hud/releases/latest)
-   and put both folders in your server's `resources/` folder:
+1. On the [latest release](https://github.com/elconm/elcon_hud/releases/latest), download
+   `elcon_hud-v….zip` under **Assets** (the "Source code" zips have the same two folders
+   inside, one level down) and put both folders in your server's `resources/` folder:
    - `elcon_hud`: the HUD.
    - `elcon_hud_game`: a small FiveM-style helper that reads health and the car's speed
      (FasterMP gives those readings only to FiveM-style resources). Without it the HUD still
